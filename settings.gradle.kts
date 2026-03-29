@@ -19,5 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "EasyShop"
+rootProject.name = "EasyShop - Main"
 include(":app")
+ 

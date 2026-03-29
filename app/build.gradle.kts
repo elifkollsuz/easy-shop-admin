@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.elif.easyshop"
+    namespace = "com.elif.main.easyshop"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.elif.easyshop"
+        applicationId = "com.elif.main.easyshop"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
@@ -38,8 +38,10 @@ dependencies {
     implementation("com.github.bumptech.glide:glide:4.14.2")
     implementation(libs.firebase.database)
     implementation(libs.firebase.storage)
+    implementation(libs.firebase.auth)
     annotationProcessor("com.github.bumptech.glide:compiler:4.14.2")
     implementation("com.github.clans:fab:1.6.4")
+    implementation("com.google.code.gson:gson:2.10.1")
 
     implementation(libs.appcompat)
     implementation(libs.material)
